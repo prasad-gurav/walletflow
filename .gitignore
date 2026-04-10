@@ -1,3 +1,9 @@
 .venv
 .env
 .env.local
+.agents
+
+walletflow/db.sqlite3
+walletflow/staticfiles
+walletflow/media
+**/*/__pycache__/
